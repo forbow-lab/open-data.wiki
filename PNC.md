@@ -7,6 +7,11 @@
 * **Cohort paper**: [Satterthwaite, T. D., Connolly, J. J., Ruparel, K., Calkins, M. E., Jackson, C., Elliott, M. A., Roalf, D. R., Hopson, R., Prabhakaran, K., Behr, M., Qiu, H., Mentch, F. D., Chiavacci, R., Sleiman, P. M. A., Gur, R. C., Hakonarson, H., & Gur, R. E. (2016). The Philadelphia Neurodevelopmental Cohort: A publicly available resource for the study of normal and abnormal brain development in youth. NeuroImage, 124(Pt B), 1115–1119.](https://pubmed.ncbi.nlm.nih.gov/25840117/)
 * **Neuroimaging paper**: [Satterthwaite, T. D., Elliott, M. A., Ruparel, K., Loughead, J., Prabhakaran, K., Calkins, M. E., Hopson, R., Jackson, C., Keefe, J., Riley, M., Mentch, F. D., Sleiman, P., Verma, R., Davatzikos, C., Hakonarson, H., Gur, R. C., & Gur, R. E. (2014). Neuroimaging of the Philadelphia neurodevelopmental cohort. NeuroImage, 86, 544–553.](https://pubmed.ncbi.nlm.nih.gov/23921101/)
 
+**Data:**
+
+* Neurodevelopmental Genomics: Trajectories of Complex Phenotypes [dbGaP](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000607.v3.p2)
+* [Phenotypes and data dictionary](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/dataset.cgi?study_id=phs000607.v3.p2&phv=375707&phd=5001&pha=&pht=3445&phvf=&phdf=&phaf=&phtf=&dssp=1&consent=&temp=1)
+
 **Notes:**
 
 * Access renewed ~ July 2021
