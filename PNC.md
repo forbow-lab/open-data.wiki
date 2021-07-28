@@ -14,4 +14,5 @@
 
 **Notes:**
 
-* Access renewed ~ July 2021
+* Access expires July 12 2022
+* Available MRI images for 997 Subjects at [download link](https://dbgap.ncbi.nlm.nih.gov/aa/wga.cgi?page=request_details_pi&filter=arid&arid=445631) with Rudolf login
