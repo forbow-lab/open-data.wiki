@@ -29,6 +29,8 @@
   * ABIDE/Outputs/fmriprep
   * ABIDE_Initiative/Derivatives/fmriprep
   * ABIDE2/Outputs/fmriprep/fmriprep
+* N = 1114 | BIDS: 1.1.1 | fMRIPrep: 1.2.5 (Dec 2018)
+
 
 **Notes:**
 
