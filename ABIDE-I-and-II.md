@@ -23,7 +23,7 @@
 * fcp-indi/data/Projects/ABIDE_Initiative/Outputs/
 
 **Processed data:**
-* Available on above S3 bucket
+* Available on above [S3 bucket](http://preprocessed-connectomes-project.org/abide/download.html)
 * ABIDE/RawDataBIDS includes func data
 * fMRIprep included: 
   * ABIDE/Outputs/fmriprep
