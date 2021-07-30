@@ -16,6 +16,9 @@
 * Func data in bids format:
 * HBN/MRI/Site-CBIC/subNDARAC350XUM/func
       * Rest (2 sessions for some sites) + movie viewing
+      * RU N = 1227; CBIC = 288; CUNY = 25; SI = 343
+      * BIDS: 1.0.2
+
 * Release 8 and 9 behind
 
 **Phenotypic data:** [Healthy Brain Network](https://data.healthybrainnetwork.org/main.php)
