@@ -14,6 +14,8 @@ A Model for Accelerating the Pace of Discovery Science in Psychiatry.
 
 * [Instructions](http://fcon_1000.projects.nitrc.org/indi/enhanced/neurodata.html)
 * `s3://fcp-indi/data/Projects/RocklandSample/RawDataBIDSLatest`
+* N = 1334 | BIDS: 1.0.0 | No fMRI prep
+
 
 **Phenotypic data:**
 
