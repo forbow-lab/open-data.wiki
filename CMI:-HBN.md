@@ -15,11 +15,10 @@
 * CPAC processed
 * Func data in bids format:
 * HBN/MRI/Site-CBIC/subNDARAC350XUM/func
-      * Rest (2 sessions for some sites) + movie viewing
-      * RU N = 1227; CBIC = 288; CUNY = 25; SI = 343
-      * BIDS: 1.0.2
+  * Rest (2 sessions for some sites) + movie viewing
+  * RU N = 1227; CBIC = 288; CUNY = 25; SI = 343
+  * BIDS: 1.0.2
 
-* Release 8 and 9 behind
 
 **Phenotypic data:** [Healthy Brain Network](https://data.healthybrainnetwork.org/main.php)
 * [LORIS instructions](http://fcon_1000.projects.nitrc.org/indi/cmi_healthy_brain_network/Pheno_Access.html#Loris)
@@ -29,3 +28,4 @@
 
 * [LORIS](http://fcon_1000.projects.nitrc.org/indi/cmi_healthy_brain_network/Pheno_Access.html#Loris) (vs COINS) is best way to access phenotypic data now
 * Initial data quality assessment by site SI > CBIC > RU
+* Behind Release 8 and 9
