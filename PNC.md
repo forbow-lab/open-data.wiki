@@ -21,3 +21,6 @@
 * Structural processed with FS6 end of 2020, ~1591 scans higher than quoted due to likely duplicates. [Original paper](https://pubmed.ncbi.nlm.nih.gov/23921101/) reporting on more stringent QC: 
 
 > In ongoing analyses, due to the deleterious effects of motion on connectivity data, amore stringent exclusion criterium of MRDN0.2 mm orN20 displacements over 0.2 mmhas been used, resulting in a sample of **n = 1018.**
+
+** Carl - 2021/08/01:
+Converting PNC resting-state DICOMS and T1w DICOMS to /shared/uher/BrainAge/PNC/Analysis/BIDS_raw/.
