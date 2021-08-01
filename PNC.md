@@ -23,4 +23,6 @@
 > In ongoing analyses, due to the deleterious effects of motion on connectivity data, amore stringent exclusion criterium of MRDN0.2 mm orN20 displacements over 0.2 mmhas been used, resulting in a sample of **n = 1018.**
 
 ** Carl - 2021/08/01:
+
 Converting PNC resting-state DICOMS and T1w DICOMS to /shared/uher/BrainAge/PNC/Analysis/BIDS_raw/.
+Found only 2 subjects with complete FUNC_BOLD_REST Dicoms in Downloads. Need to download for all.
