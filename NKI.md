@@ -20,6 +20,7 @@ A Model for Accelerating the Pace of Discovery Science in Psychiatry.
 **Phenotypic data:**
 
 * Accessing the Full Phenotypic NKI-RS Releases — Nathan Kline Institute - [Rockland Sample documentation](http://fcon_1000.projects.nitrc.org/indi/enhanced/phenotypicdata.html)
+* http://fcon_1000.projects.nitrc.org/indi/enhanced/aws_links.csv
 * Paperwork  + LORIS or COINS
 
 
