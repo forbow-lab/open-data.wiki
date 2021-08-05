@@ -6,7 +6,9 @@
 
 * Lifespan HCP Release 2.0 includes cross-sectional visit 1 (V1) preprocessed structural and functional imaging data, unprocessed V1 imaging data for all included modalities (structural, high-res hippocampal T2, resting state fMRI, task fMRI, diffusion, and ASL), and non-imaging demographic and behavioral assessment data from 725 HCP-Aging (HCP-A, ages 36-100+) and **652 HCP-Development (HCP-D, ages 5-21) healthy participants**, respectively (22+ TB of data/project!). 
 
-**Meta-data (Lifespan 2.0 release):**
+**Citation:** [Somerville, L. H., Bookheimer, S. Y., Buckner, R. L., Burgess, G. C., Curtiss, S. W., Dapretto, M., Elam, J. S., Gaffrey, M. S., Harms, M. P., Hodge, C., Kandala, S., Kastman, E. K., Nichols, T. E., Schlaggar, B. L., Smith, S. M., Thomas, K. M., Yacoub, E., Van Essen, D. C., & Barch, D. M. (12 2018). The Lifespan Human Connectome Project in Development: A large-scale study of brain connectivity development in 5-21 year olds. NeuroImage, 183, 456–468.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6416053/)
+
+**Meta-data** (Lifespan 2.0 release):
 
 * [HCP-Development Completeness CSV](https://www.humanconnectome.org/storage/app/media/documentation/LS2.0/HCD_LS_2.0_subject_completeness.csv)
 * [Behavioural data dictionary](https://www.humanconnectome.org/storage/app/media/documentation/LS2.0/LS2.0_Crosswalk_Behavioral_Data_Dictionary.xlsx)
