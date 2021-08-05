@@ -7,9 +7,9 @@ There are file transfer programs that can handle S3 natively and will allow you 
 
 1. Open Cyberduck and click on Open Connection.
 2. Set the application protocol in the dropdown menu to S3 (Amazon Simple Storage Service).
-3. Set the server to s3.amazonaws.com.
-4. Check the box labelled Anonymous Login.
+3. Set the server to `s3.amazonaws.com`.
+4. Check the box labelled `Anonymous Login`.
 5. Expand the More Options tab
-   * To access compressed files (.tar.gz), set Path to fcp-indi/data/Archives/HBN
-   * To access uncompressed files, set Path to fcp-indi/data/Projects/HBN
+   * To access compressed files (.tar.gz), set Path to `fcp-indi/data/Archives/HBN`
+   * To access uncompressed files, set Path to `fcp-indi/data/Projects/HBN`
 6. Click Connect.
