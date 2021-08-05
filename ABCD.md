@@ -30,7 +30,7 @@
   * 30-month: 3601
 * As of this writing, there are `70376` columns (variables). All tables used to merge are directly from DAIRC instead of NDA data repository for ABCD release 3.0. 
 
-** Accessing RDS file**
+**Accessing RDS file**
 
 1.	Go to [RDS download site](https://nda.nih.gov/study.html?id=1042)
 2.	Click on the Release Notes or RDS folder. 
