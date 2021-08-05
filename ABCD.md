@@ -1,8 +1,59 @@
-# [ABCD Study](https://abcdstudy.org/)
+# [Adolescent Brain Cognitive Development Study](https://abcdstudy.org/)
+
+### Description:
+
+> The Adolescent Brain Cognitive Development (ABCD) Study® is the largest long-term study of brain development and child health in the United States. The National Institutes of Health (NIH) funded leading researchers in the fields of adolescent development and neuroscience to conduct this ambitious project. The ABCD Research Consortium consists of a Coordinating Center, a Data Analysis, Informatics & Resource Center, and __21__ research sites across the country (see map), which have invited __11,878 children ages 9-10__ to join the study. Researchers will track their biological and behavioral development through adolescence into young adulthood.
+
+* ABCD [course](https://www.abcd-repronim.org/syllabus.html)
+* Neuroimaging [lectures](https://abcd-repronim.github.io/materials/week-4/)
+
+### Citations:
+
+* [Casey, B. J., Cannonier, T., Conley, M. I., Cohen, A. O., Barch, D. M., Heitzeg, M. M., Soules, M. E., Teslovich, T., Dellarco, D. V., Garavan, H., Orr, C. A., Wager, T. D., Banich, M. T., Speer, N. K., Sutherland, M. T., Riedel, M. C., Dick, A. S., Bjork, J. M., Thomas, K. M., … ABCD Imaging Acquisition Workgroup. (2018). The Adolescent Brain Cognitive Development (ABCD) study: Imaging acquisition across 21 sites. Developmental Cognitive Neuroscience, 32, 43–54.](https://www.sciencedirect.com/science/article/pii/S1878929317301214)
+* [Hagler, D. J., Hatton, S., Cornejo, M. D., Makowski, C., Fair, D. A., Dick, A. S., Sutherland, M. T., Casey, B. J., Barch, D. M., Harms, M. P., Watts, R., Bjork, J. M., Garavan, H. P., Hilmer, L., Pung, C. J., Sicat, C. S., Kuperman, J., Bartsch, H., Xue, F., … Dale, A. M. (2018). Image processing and analysis methods for the Adolescent Brain Cognitive Development Study. NeuroImage, 202, 457739.](https://www.sciencedirect.com/science/article/abs/pii/S1053811919306822?via%3Dihub)
+
+
+### Data access:
+
+* [NDA ABCD](https://nda.nih.gov/abcd)
+* access renewed 2021-07-01
+
+
+### QC notes:
+
+|     ABCD Recommended   Imaging Inclusion      |     abcd_imgincl01        |
+|-----------------------------------------------|---------------------------|
+|     ABCD MRI QC Raw   Part 1                  |     mriqc102              |
+|     ABCD MRI QC Raw   Part 2                  |     mriqcp202             |
+|     ABCD MRI QC Raw   Part 3                  |     mriqcp302             |
+|     FreeSurfer QC                             |     freesqc01             |
+|     ABCD dMRI Post   Processing QC            |     dmriqc01              |
+|     Manual fMRI   Post-Processing QC          |     fmriqc01              |
+|     Automated   Post-Processing QC Metrics    |     abcd_auto_postqc01    |
+
+
+**MRI raw QC**
+
+* 0 = reject, 1 = Accept
+* Same with FreeSurfer, etc
+* 0-3 absent to severe for artifact types
+* Manual fMRI: covers 10% of subject and mainly internal QC measure
+
+**ABCD recommendations for inclusion**
+
+* T1w data meets all criteria for inclusion
+* imgincl_t1w_include = 1
+* imgincl_t2w_include = 1
+* dMRI has 9 checks imgincl_dmri_include = 1
+
+
+
+
+### Notes:
 
 * Access renewed 2021-07-01
-* More documents found at `Sync\Neuroimaging\Open data`
-* To be populated with more details
+* More documents found at `Neuroimaging\open-data`
+
 
 ---
 
@@ -14,7 +65,7 @@ Watch for fMRI prep derivatives at this [link](https://osf.io/89pyd/):
 
 **To-do:**
 
-- [ ] Update wiki and main page, include links to course
+- [x] Update wiki and main page, include links to course
 - [ ] Acquire latest RDS file
 - [ ] Check load ram usage
 - [ ] Plot age range
