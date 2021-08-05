@@ -15,8 +15,9 @@ CoRR includes 33 datasets, of which 32 are currently available for download, con
 
 **Citation:** [Zuo, X.-N. et al. An open science resource for establishing reliability and reproducibility in functional connectomics. Sci Data 1, 1–13 (**2014**).](https://www.nature.com/articles/sdata201449)
 
-[**Data access:**](http://fcon_1000.projects.nitrc.org/indi/CoRR/html/samples.html) and **individual sites**.
+**Data access:**
 
+* Phenotypes and individual sites available at [fcon_1000 nitrc website](http://fcon_1000.projects.nitrc.org/indi/CoRR/html/samples.html)
 * Avail through cyberduck portal, FreeSurfer 6.
 * Processed LGI internally.
 * CORR/Outputs/fmriprep/fmriprep
