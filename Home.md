@@ -1,7 +1,15 @@
-* [ADHD-200](https://github.com/forbow-lab/open-data/wiki/ADHD200)
-* [ABCD](https://github.com/forbow-lab/open-data/wiki/ABCD)
-* [**PNC** - Philadelphia neurodevelopmental cohort](https://github.com/forbow-lab/open-data/wiki/PNC)
+[General S3 bucket instructions](https://github.com/forbow-lab/open-data/wiki/AWS-S3-bucket-instructions)
+
+
+## Open Dataset Descriptions
+
 * [**HBN** - Child Mind Institute: healthy brain network](https://github.com/forbow-lab/open-data/wiki/CMI:-HBN)
+* [**ABCD** - The Adolescent Brain Cognitive Development Study](https://github.com/forbow-lab/open-data/wiki/ABCD)
+* [**HCP-D** - HCP-Development](https://github.com/forbow-lab/open-data/wiki/HCP-D)
+* [**PNC** - Philadelphia neurodevelopmental cohort](https://github.com/forbow-lab/open-data/wiki/PNC)
+* [**NKI** - Enhanced Nathan Kline Institute - Rockland Sample](https://github.com/forbow-lab/open-data/wiki/NKI)
+* [**PING** - Pediatric Imaging, Neurocognition, and Genetics](https://github.com/forbow-lab/open-data/wiki/PING)
 * [**ABIDE** - Autism Brain Imaging Data Exchange](https://github.com/forbow-lab/open-data/wiki/ABIDE-I-and-II)
-* HCPdev2 - 2021/08/01: downloads have RS and FieldMaps, but missing T1w/T2w. 
-* Rockland - http://fcon_1000.projects.nitrc.org/indi/enhanced/aws_links.csv
+* [**CoRR** - Consortium for Reliability and Reproducibility](https://github.com/forbow-lab/open-data/wiki/CoRR)
+* [**ADHD-200** - International Neuroimaging Datasharing Initiative (INDI), the ADHD-200 Sample](https://github.com/forbow-lab/open-data/wiki/ADHD200)
+* [**NIHPD** - The NIH MRI study of normal brain development](https://github.com/forbow-lab/open-data/wiki/NIHPD)
