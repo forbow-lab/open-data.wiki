@@ -18,6 +18,27 @@
 * [NDA ABCD](https://nda.nih.gov/abcd)
 * access renewed 2021-07-01
 
+### RDS file:
+
+* Formatted [RDS](https://nda.nih.gov/study.html?id=1042) file for working directly in `R`
+* It is approximately 6.1 GB, 54594 rows,  and includes following 6 events:
+  * Baseline: 11878,
+  * 1 year: 11235,
+  * 2 year: 6571,
+  * 6-month:  11398,
+  * 18-month:9911,
+  * 30-month: 3601
+* As of this writing, there are `70376` columns (variables). All tables used to merge are directly from DAIRC instead of NDA data repository for ABCD release 3.0. 
+
+** Accessing RDS file**
+
+1.	Go to [RDS download site](https://nda.nih.gov/study.html?id=1042)
+2.	Click on the Release Notes or RDS folder. 
+3.	Provide login and password to download.
+4.	Uncompress the downloaded folder.
+5.	To read RDS: `dat <- readRDS("nda3.0.Rds")`
+
+
 
 ### QC notes:
 
@@ -54,7 +75,6 @@
 * Access renewed 2021-07-01
 * More documents found at `Neuroimaging\open-data`
 
-
 ---
 
 Watch for fMRI prep derivatives at this [link](https://osf.io/89pyd/):
@@ -66,7 +86,7 @@ Watch for fMRI prep derivatives at this [link](https://osf.io/89pyd/):
 **To-do:**
 
 - [x] Update wiki and main page, include links to course
-- [ ] Acquire latest RDS file
+- [x] Acquire latest RDS file
 - [ ] Check load ram usage
 - [ ] Plot age range
 - [ ] Check Desikan atlas name conventions
