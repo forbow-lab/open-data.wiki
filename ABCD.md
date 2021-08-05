@@ -87,7 +87,7 @@ Watch for fMRI prep derivatives at this [link](https://osf.io/89pyd/):
 
 - [x] Update wiki and main page, include links to course
 - [x] Acquire latest RDS file
-- [ ] Check load ram usage
-- [ ] Plot age range
+- [x] Check load ram usage: 28GB
+- [x] Plot age range: 8.9 years to 13.75 years
 - [ ] Check Desikan atlas name conventions
 
