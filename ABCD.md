@@ -83,7 +83,7 @@ Watch for fMRI prep derivatives at this [link](https://osf.io/89pyd/):
 
 ---
 
-**To-do:**
+### To-do:
 
 - [x] Update wiki and main page, include links to course
 - [x] Acquire latest RDS file
