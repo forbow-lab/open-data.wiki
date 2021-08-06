@@ -18,9 +18,9 @@
 
 **Data access:**
 
-Data collection for the study is now complete and the PING Data Resource is available to the scientific community via the [NIMH Data Archive (NDA)](https://nda.nih.gov/edit_collection.html?id=2607). If you would like access to PING data, please go to the NDA site, create an account, and file the data use certificate.
-
-In depth instructions on [nitrc](https://www.nitrc.org/plugins/mwiki/index.php/ping:MainPage).
+* Data collection for the study is now complete and the PING Data Resource is available to the scientific community via the [NIMH Data Archive (NDA)](https://nda.nih.gov/edit_collection.html?id=2607). If you would like access to PING data, please go to the NDA site, create an account, and file the data use certificate.
+* In depth instructions on [nitrc](https://www.nitrc.org/plugins/mwiki/index.php/ping:MainPage).
+* NIMH Data Archive permission expired Oct 9, 2020
 
 **Notes:**
 
