@@ -10,4 +10,8 @@
 
 Data collection for the study is now complete and the PING Data Resource is available to the scientific community via the [NIMH Data Archive (NDA)](https://nda.nih.gov/edit_collection.html?id=2607). If you would like access to PING data, please go to the NDA site, create an account, and file the data use certificate.
 
+**Notes:**
+
+* Description of 1400 scans, Cheng et al 2018 used 953, Holly accessed ~700 T1/T2 so might be a few releases behind.
+
 
