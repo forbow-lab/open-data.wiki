@@ -23,6 +23,7 @@
 > In ongoing analyses, due to the deleterious effects of motion on connectivity data, a more stringent exclusion criterium of MRDN 0.2 mm or N20 displacements over 0.2 mm has been used, resulting in a sample of **n = 1018.**
 
 * Phenotypes not on PBIL
+* `Affection_Status` indicates whether [participant is a case or control](https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000607/phs000607.v3.p2/pheno_variable_summaries/phs000607.v3.pht003442.v2.Neurodevelopmental_Genomics_Subject.data_dict.xml).
 
 
 **To-do:**
