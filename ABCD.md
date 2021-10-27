@@ -38,7 +38,7 @@
 4.	Uncompress the downloaded folder.
 5.	To read RDS: `dat <- readRDS("nda3.0.Rds")`
 
-
+---
 
 ### QC notes:
 
@@ -67,8 +67,18 @@
 * imgincl_t2w_include = 1
 * dMRI has 9 checks imgincl_dmri_include = 1
 
+---
 
+### Imaging data dictionary
 
+Structural MRI links:
+
+* data dictionary [sMRI part 1](https://nda.nih.gov/data_structure.html?short_name=abcd_smrip101)
+    * desikan
+* data dictionary [sMRI part 2](https://nda.nih.gov/data_structure.html?short_name=abcd_smrip201)
+    * other
+
+---
 
 ### Notes:
 
@@ -89,5 +99,5 @@ Watch for fMRI prep derivatives at this [link](https://osf.io/89pyd/):
 - [x] Acquire latest RDS file
 - [x] Check load ram usage: 28GB
 - [x] Plot age range: 8.9 years to 13.75 years
-- [ ] Check Desikan atlas name conventions
+- [x] Check Desikan atlas name conventions
 
