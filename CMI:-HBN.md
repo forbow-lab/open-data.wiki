@@ -38,6 +38,6 @@
 
 ### To-do
 
-[] double-check how this was processed, or which derivatives were downloaded
-[] download release 8
-[] download release 9
+- [ ] double-check how this was processed, or which derivatives were downloaded
+- [ ] download release 8
+- [ ] download release 9
