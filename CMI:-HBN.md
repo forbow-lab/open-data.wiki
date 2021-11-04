@@ -34,7 +34,11 @@
 
 * [LORIS](http://fcon_1000.projects.nitrc.org/indi/cmi_healthy_brain_network/Pheno_Access.html#Loris) (vs COINS) is best way to access phenotypic data now
 * Initial data quality assessment by site SI > CBIC > RU
-* Behind Release 8 and 9
+* `MRI\Site-CBIC`
+    * 288 lines in `participants.tsv` in derivatives, only mention R3 and R4
+    * However, ~1096 raw items
+    * 700+ actual derivatives
+
 
 ### To-do
 
