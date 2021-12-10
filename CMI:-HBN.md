@@ -42,6 +42,6 @@
 
 ### To-do
 
-- [ ] double-check how this was processed, or which derivatives were downloaded
-- [ ] download release 8
-- [ ] download release 9
+- [x] double-check how this was processed, or which derivatives were downloaded
+- [x] download release 8
+- [x] download release 9
